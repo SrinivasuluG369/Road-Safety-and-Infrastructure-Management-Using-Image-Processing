@@ -1,2 +1,3 @@
 # Road-Safety-and-Infrastructure-Management-Using-Image-Processing
-Road Safety and Infrastructure Management Using Image Processing is a Python-based project that uses OpenCV and Flask to detect road damage from images, highlight damaged areas, calculate damage percentage, and classify road conditions as Good, Fair, or Poor. The system aims to support efficient road monitoring and infrastructure maintenance.
+Automated road safety system using Python, OpenCV, and Flask to detect cracks and potholes from road images. The system applies image processing techniques such as HLS masking, Black-Hat transformation, adaptive thresholding, and morphological operations to calculate damage percentage and classify road conditions as Good, Fair, or Poor.
+
